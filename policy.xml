@@ -1,0 +1,16 @@
+<policies>
+    <inbound>
+        <base />
+        <!-- 送信先を Foundry バックエンドにする。ロギングは診断設定側で行うためポリシーは最小構成。 -->
+        <set-backend-service backend-id="{backend-id}" />
+    </inbound>
+    <backend>
+        <base />
+    </backend>
+    <outbound>
+        <base />
+    </outbound>
+    <on-error>
+        <base />
+    </on-error>
+</policies>
